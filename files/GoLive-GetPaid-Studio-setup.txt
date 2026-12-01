@@ -1,0 +1,38 @@
+GOLIVE GETPAID STUDIO: ONE-PAGE SETUP (ANDROID AND IPHONE)
+
+BEFORE YOU START
+  Your starter website is online (Chapter 6). Your Studio address is:
+  your-address.pages.dev/golive-getpaid-studio/
+
+1. OPEN THE STUDIO AND SAVE IT
+  Open the address above on your phone.
+  Android (Chrome): menu (three dots) > Add to Home screen.
+  iPhone (Safari): Share > Add to Home Screen.
+
+2. FILL IN THE SETUP PAGE
+  Type your web address once, check the disclosure line, and add a product.
+  Choose Address bar height: High only if the platform's buttons cover your address bar.
+  Each graphic gets its own link. Tap Copy next to the one you want.
+
+3. ADD THE GRAPHICS TO YOUR STREAMING APP
+  Android: PRISM Live Studio. Add a Web (browser) overlay and paste the link.
+    Turn on "Allow display over other apps" so your stream keeps running if you switch apps.
+  iPhone: Moblin (add a Browser widget) or PRISM Live Studio (Web overlay). Paste the link.
+  Computer: OBS Studio > Sources > + > Browser. Paste the link. Width 1920, height 1080.
+  Paste the WHOLE link. Streaming apps don't see what you typed in your browser, only the link.
+  Changed the product? Copy the Spotlight link again and replace it in your app.
+
+4. TEST PRIVATELY
+  Go live on a private or unlisted stream and watch from a second phone.
+  Check: address readable, disclosure on screen, nothing covered by the platform's buttons.
+
+5. BEFORE EVERY SHOW
+  Open Signal Check, stand where you'll film, tap the button.
+  Green: 1080p. Yellow: 720p. Red: lower your bitrate, or record and post later.
+  Never run it while you're live.
+
+THE GRAPHICS
+  Address bar ........ your web address, lower right, the whole show
+  Disclosure bar ..... your commission notice, the whole show
+  Product spotlight .. product name, the one problem it fixes, where the link is (never a price)
+  Verdict: green check / ghost town .. for Idea Verdict Live shows (Chapter 13)

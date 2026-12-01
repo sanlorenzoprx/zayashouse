@@ -8,16 +8,16 @@ The site is a dependency-free single-page application designed for Cloudflare.
 
 The public hierarchy is intentionally simple:
 
-`Zayas House LLC -> StoryFactory -> Creative Intelligence System -> GhostTown integrated use case -> Product Plugin Creation Engine scale path`
+`Zayas House LLC -> StoryFactory -> Creative Intelligence System -> Ghost Town Verdict integrated use case -> Product Plugin Creation Engine scale path`
 
-Zayas House is the technology company. StoryFactory is the flagship product. GhostTownTest is the first integrated product case used to prove StoryFactory against real product and conversion workflows.
+Zayas House is the technology company. StoryFactory is the flagship product. Ghost Town Verdict (ghosttownverdict.app, formerly GhostTownTest) is the first integrated product case used to prove StoryFactory against real product and conversion workflows.
 
 ## Included routes
 
 - `/` — company + flagship StoryFactory overview
 - `/storyfactory` — flagship product and commercial model
 - `/technology` — architecture, infrastructure, and Product Plugin Creation Engine
-- `/products` — flagship product + GhostTown proof environment
+- `/products` — flagship product + Ghost Town Verdict proof environment
 - `/about` — company identity and focus
 - `/contact` — contact form, company email, and Copy email button
 - `/support` — customer support and billing help
@@ -25,6 +25,19 @@ Zayas House is the technology company. StoryFactory is the flagship product. Gho
 - `/privacy` — Privacy Policy
 - `/refunds` — Refund and Cancellation Policy
 - `/delivery` — Digital Delivery and Fulfillment Policy
+
+## Book and affiliate pages (static)
+
+These are plain HTML folders served as static assets. They are not part of the SPA in `app.js` and use `books.css`.
+
+- `/series`, `/es/series` — the Go Live, Get Paid book series
+- `/roadmap`, `/es/roadmap`, `/roadmap/traffic` — book resource hubs (these addresses are printed in the books; never change them)
+- `/roadmap/...` chapter, download, prompts, website and workbook pages
+- `/affiliates`, `/es/affiliates` — Ghost Town Verdict affiliate program
+- `/updates`, `/disclosure` — rule-change log and publisher disclosure
+- `/files/` — free downloads (roadmap packages, starter website, workbook)
+
+They link to the company `/privacy` policy. Download links have no email gate.
 
 ## Local preview
 

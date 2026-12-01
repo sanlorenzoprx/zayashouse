@@ -114,7 +114,7 @@ h1 { max-width: 800px; margin: 0; font-size: clamp(46px, 7vw, 82px); font-weight
 .contact-card a { color: #f0d3a2; }
 
 .site-footer { padding: 58px 0 22px; color: #c7cfdb; background: #080e19; }
-.footer-grid { display: grid; grid-template-columns: 1.5fr .8fr .9fr 1.2fr; gap: 42px; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr .8fr .9fr .9fr 1.2fr; gap: 36px; }
 .footer-grid h2 { margin: 0 0 15px; color: var(--white); font-size: 15px; letter-spacing: 0; }
 .footer-grid a { display: block; margin: 9px 0; text-decoration: none; }
 .footer-grid p { max-width: 330px; font-size: 14px; }
