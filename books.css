@@ -1,0 +1,15 @@
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1a1a1a;background:#fbfaf7}
+a{color:#0f766e}.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{border-bottom:1px solid #e5e2da;background:#fff}header .wrap{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:12px 18px}
+header .brand{font-weight:800;color:#111;text-decoration:none;margin-right:auto}header nav a{margin-left:12px;text-decoration:none;font-weight:600;white-space:nowrap;display:inline-block}
+main{padding:24px 0 40px}h1{font-size:1.9rem;line-height:1.2;margin:.3em 0}h2{font-size:1.25rem;margin-top:1.8em}
+.kicker{text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;color:#666;font-weight:700}
+.lead{font-size:1.12rem;color:#444}.btn{display:inline-block;background:#0f766e;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:4px 8px 4px 0}
+.btn.alt{background:#fff;color:#0f766e;border:2px solid #0f766e}.card{background:#fff;border:1px solid #e5e2da;border-radius:14px;padding:16px 18px;margin:14px 0}
+.gtv{border-left:6px solid #15803d}.muted{color:#666}.small{font-size:.9rem}ul.list{padding-left:1.2em}ul.list li{margin:.3em 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}.grid a{display:block;background:#fff;border:1px solid #e5e2da;border-radius:10px;padding:10px 12px;text-decoration:none;color:#111}
+.grid a span{display:block;font-size:.8rem;color:#666}pre{white-space:pre-wrap;background:#f3f1ec;border-radius:10px;padding:14px;font-size:.85rem;overflow-x:auto}
+.copy{float:right;font:inherit;font-weight:700;border:0;border-radius:8px;background:#0f766e;color:#fff;padding:6px 12px;cursor:pointer}
+footer{border-top:1px solid #e5e2da;padding:18px 0 30px;font-size:.9rem;color:#666}.note{background:#fff7e6;border:1px solid #f5d28a;border-radius:10px;padding:10px 14px}
+@media print{header,footer,.btn,.copy{display:none}body{background:#fff}}

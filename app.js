@@ -33,7 +33,7 @@ const pages = {
         <aside class="hero-card hero-proof">
           <span class="status status-live">Working MVP</span>
           <strong>StoryFactory — The Creative Intelligence System</strong>
-          <p>Built by Zayas House LLC and being proven through real product workflows, beginning with GhostTownTest.</p>
+          <p>Built by Zayas House LLC and being proven through real product workflows, beginning with Ghost Town Verdict.</p>
           <div class="mini-pipeline" aria-label="StoryFactory workflow">
             <span>Product</span><i>→</i><span>Story</span><i>→</i><span>Media</span><i>→</i><span>Distribution</span><i>→</i><span>Learning</span>
           </div>
@@ -91,9 +91,9 @@ const pages = {
       <div class="shell split">
         <div>
           <p class="eyebrow">First integrated use case</p>
-          <h2>GhostTown gives StoryFactory a real product to learn from.</h2>
-          <p>GhostTownTest helps entrepreneurs test whether a business idea has real demand before they spend heavily. StoryFactory uses GhostTown as a first integrated product case: product context enters the system, creative is produced and distributed, and product outcomes can flow back into learning.</p>
-          <a class="button button-primary" href="https://ghosttowntest.com" target="_blank" rel="noopener">Visit GhostTownTest</a>
+          <h2>Ghost Town Verdict gives StoryFactory a real product to learn from.</h2>
+          <p>Ghost Town Verdict helps entrepreneurs test whether a business idea has real demand before they spend heavily. StoryFactory uses Ghost Town Verdict as a first integrated product case: product context enters the system, creative is produced and distributed, and product outcomes can flow back into learning.</p>
+          <a class="button button-primary" href="https://ghosttownverdict.app" target="_blank" rel="noopener">Visit Ghost Town Verdict</a>
         </div>
         <div class="dark-note">
           <span class="kicker">Why this matters</span>
@@ -195,8 +195,8 @@ const pages = {
       <div class="shell split">
         <div>
           <p class="eyebrow">Proof environment</p>
-          <h2>GhostTownTest is the first integrated product case.</h2>
-          <p>GhostTown supplies real product context, story opportunities, conversion events, and commercial outcomes. StoryFactory supplies the shared creative, production, distribution, and learning system.</p>
+          <h2>Ghost Town Verdict is the first integrated product case.</h2>
+          <p>Ghost Town Verdict supplies real product context, story opportunities, conversion events, and commercial outcomes. StoryFactory supplies the shared creative, production, distribution, and learning system.</p>
         </div>
         <div class="product-facts">
           <div><strong>Story inputs</strong><span>Pattern stories + factual cases</span></div>
@@ -282,9 +282,9 @@ const pages = {
       <div class="shell split">
         <div>
           <p class="eyebrow">First integrated product case</p>
-          <h2>GhostTownTest</h2>
-          <p>GhostTown helps entrepreneurs test whether a business idea has real demand before committing heavily. It provides StoryFactory with real product context, creative topics, conversion events, and business outcomes.</p>
-          <a class="button button-dark" href="https://ghosttowntest.com" target="_blank" rel="noopener">Visit GhostTownTest</a>
+          <h2>Ghost Town Verdict</h2>
+          <p>Ghost Town Verdict helps entrepreneurs test whether a business idea has real demand before committing heavily. It provides StoryFactory with real product context, creative topics, conversion events, and business outcomes.</p>
+          <a class="button button-dark" href="https://ghosttownverdict.app" target="_blank" rel="noopener">Visit Ghost Town Verdict</a>
         </div>
         <div class="notice">
           <strong>Why internal products matter</strong>
@@ -305,7 +305,7 @@ const pages = {
       <p>StoryFactory combines product analysis, creative reasoning, story shaping, media production, localization, distribution, and performance learning. Video is an important output, but the core product is the intelligence layer that decides what to create and learns what works.</p>
 
       <h2>How we are proving it</h2>
-      <p>We build against real internal products. GhostTownTest is the first integrated product case, providing real product context and measurable conversion outcomes while StoryFactory provides the shared creative and distribution system.</p>
+      <p>We build against real internal products. Ghost Town Verdict is the first integrated product case, providing real product context and measurable conversion outcomes while StoryFactory provides the shared creative and distribution system.</p>
 
       <h2>How it scales</h2>
       <p>The Product Plugin Creation Engine is the next scaling layer: AI-assisted product interpretation combined with deterministic contracts, runtime validation, and observed learning. The goal is to onboard different products without building a separate StoryFactory for each one.</p>
