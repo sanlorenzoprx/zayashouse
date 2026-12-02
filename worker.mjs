@@ -6,9 +6,20 @@ const json = (body, status = 200, headers = {}) => Response.json(body, {
 });
 const configured = env => Boolean(env.CONTACT_EMAIL && env.CONTACT_TO_EMAIL && env.CONTACT_RATE_LIMITER);
 
+// The books' free resources moved to golivegetpaid.app. Book 1 prints zayashouse.com/roadmap,
+// so these addresses forward permanently, keeping the rest of the path and the query.
+const MOVED = ['/roadmap', '/es/roadmap', '/files', '/updates'];
+export const movedTo = url => {
+  const { pathname, search } = new URL(url);
+  const hit = MOVED.some(p => pathname === p || pathname.startsWith(p + '/'));
+  return hit ? `https://golivegetpaid.app${pathname}${search}` : null;
+};
+
 export default {
   async fetch(request, env) {
     const path = new URL(request.url).pathname;
+    const moved = movedTo(request.url);
+    if (moved) return Response.redirect(moved, 301);
     if (!path.startsWith('/api/')) return env.ASSETS.fetch(request);
     if (path !== '/api/contact') return json({ error: 'Not found' }, 404);
     if (request.method === 'GET') return json({ available: configured(env) });

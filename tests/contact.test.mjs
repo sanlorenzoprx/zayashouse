@@ -70,3 +70,19 @@ test('contact route has labels, email and the requested form controls', () => {
   assert.match(template, /aria-live="polite"/);
   assert.doesNotMatch(source, /Â·|â€”|â†’/);
 });
+
+test('book resources forward to golivegetpaid.app', async () => {
+  for (const [from, to] of [
+    ['https://zayashouse.com/roadmap', 'https://golivegetpaid.app/roadmap'],
+    ['https://zayashouse.com/roadmap/ch3/', 'https://golivegetpaid.app/roadmap/ch3/'],
+    ['https://zayashouse.com/roadmap/traffic/workbook/', 'https://golivegetpaid.app/roadmap/traffic/workbook/'],
+    ['https://zayashouse.com/es/roadmap/?x=1', 'https://golivegetpaid.app/es/roadmap/?x=1'],
+    ['https://zayashouse.com/files/B1-EN_roadmap-package.zip', 'https://golivegetpaid.app/files/B1-EN_roadmap-package.zip'],
+    ['https://zayashouse.com/updates/', 'https://golivegetpaid.app/updates/']]) {
+    const r = await worker.fetch(new Request(from), env);
+    assert.equal(r.status, 301); assert.equal(r.headers.get('Location'), to);
+  }
+  for (const stay of ['https://zayashouse.com/', 'https://zayashouse.com/affiliates/', 'https://zayashouse.com/roadmapx', 'https://zayashouse.com/series/']) {
+    assert.equal(await (await worker.fetch(new Request(stay), env)).text(), 'static page');
+  }
+});
