@@ -1,4 +1,5 @@
 const supportEmail = 'support@zayashouse.com';
+const bookEmail = 'support@golivegetpaid.app';
 const companyEmail = 'hello@zayashouse.com';
 const effectiveDate = 'July 30, 2026';
 
@@ -287,6 +288,8 @@ const pages = {
           <a class="button button-dark" href="https://ghosttownverdict.app" target="_blank" rel="noopener">Visit Ghost Town Verdict</a>
         </div>
         <div class="notice">
+          <strong>Go Live, Get Paid</strong>
+          <p>Our book series on selling with live streams, with a free website and app for tracking followers and shows. <a href="https://golivegetpaid.app/" target="_blank" rel="noopener">Visit golivegetpaid.app</a></p>
           <strong>Why internal products matter</strong>
           <p>We use our own products as proving grounds for StoryFactory capabilities before expanding the platform commercially. That keeps the technology tied to real workflows instead of demo-only use cases.</p>
         </div>
@@ -330,6 +333,7 @@ const pages = {
           <p id="copy-status" role="status" aria-live="polite"></p>
           <h3>Need customer support?</h3>
           <p><a href="mailto:${supportEmail}">${supportEmail}</a></p>
+          <p>Go Live, Get Paid books and app:<br><a href="mailto:${bookEmail}">${bookEmail}</a></p>
           <p>Puerto Rico, United States</p>
         </aside>
         <form id="contact-form" class="contact-form" action="/api/contact" method="post" aria-labelledby="contact-form-title">
@@ -362,6 +366,8 @@ const pages = {
       <p>Please include your name, purchase email, product name, approximate purchase date, and a clear description of the problem. Never send a complete payment-card number, password, or government identification document by email.</p>
       <h2>Billing questions</h2>
       <p>For duplicate charges, an unrecognized Zayas House charge, subscription cancellation, or an invoice request, contact us promptly. We may ask for limited transaction details such as the charge date, amount, and last four digits shown on your statement.</p>
+      <h2>Go Live, Get Paid books and app</h2>
+      <p>For the books, their free downloads, or the golivegetpaid.app website and app, email <a href="mailto:${bookEmail}">${bookEmail}</a>.</p>
       <h2>Technical support</h2>
       <p>Support covers reasonable assistance with account access, digital delivery, and documented product features. Unless a written offer states otherwise, purchases do not include custom consulting, custom software development, device repair, or support for unrelated third-party products.</p>
     </article>
