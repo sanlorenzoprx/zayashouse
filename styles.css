@@ -225,3 +225,5 @@ h1 { max-width: 800px; margin: 0; font-size: clamp(46px, 7vw, 82px); font-weight
   .flagship-card .button { margin-top: 24px; }
   .product-facts div { grid-template-columns: 1fr; gap: 4px; }
 }
+
+.content-wrap .contact-card p { color: #d7dcea; }
